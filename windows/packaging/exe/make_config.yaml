@@ -1,0 +1,11 @@
+app_id: 5B566538-42B1-4826-A479-AF079F24A65D
+publisher: Huiiii
+display_name: ToDoToDo
+output_name: totodo
+installer_output_name: totodo_setup
+install_dir_name: totodo
+create_desktop_icon: true
+locales:
+  - en
+build_args:
+  - --dart-define=APP_ENV=prod
